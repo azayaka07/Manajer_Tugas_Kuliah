@@ -110,5 +110,6 @@ Mahasiswa:
 ## Anggota Kelompok
 
 | Nama | NIM | Bagian |
+
 | Azayaka Valyandra Bakhi | 103062500097 | Penanggung jawab List Tugas dan relasi |
 | Sech Achmad Nahdi | 103062500171 | Penanggung jawab List Mahasiswa dan relasi |
